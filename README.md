@@ -1,1 +1,2 @@
 # El-comercio-de-ganado-en-pie
+Nadie pone en duda, después de lo mucho que se ha disertado sobre la mejor forma de resolver el grave problema de la crisis de las carnes, que el remedio más práctico y eficaz para combatir este grave mal consiste en la instalación de un frigorífico del Estado que funcionará sobre la doble base del abasto de la población de Montevideo y de la elaboración de carnes con destino a los mercados del exterior. 
